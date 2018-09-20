@@ -31,4 +31,17 @@
 
     <!-- the email application starts services -->
     <bool name="enable_services">true</bool>
+
+    <!-- Customize Email account's signature -->
+    <string name="customize_set_email_signature"></string>
+
+    <!-- Boolean value indicating whether we should allow force create account -->
+    <bool name="enable_force_configure_account">false</bool>
+
+    <!-- Boolean value to show Customize Email signature with brand -->
+    <bool name="config_email_signature_with_brand">false</bool>
+    <!-- Boolean value indicating whether modify email sync default size -->
+    <bool name="customize_email_sync_default_size">false</bool>
+    <!-- Customize Email sync size choice,default 307200 -->
+    <integer name="customize_mail_sync_default_size">307200</integer>
 </resources>
